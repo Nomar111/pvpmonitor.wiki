@@ -17,6 +17,7 @@ Screenshot of chat announce (system):
 
 To use the full potential i would heavily recommend on using LibSharedMedia to add custom sounds for each aura/spell:
 https://www.curseforge.com/wow/addons/libsharedmedia-3-0
+I added my shared media with a lot of custom PVP sounds. See Installation guide.
 
 ToDo: Documentation
 
