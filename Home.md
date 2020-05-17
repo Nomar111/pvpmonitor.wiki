@@ -6,7 +6,7 @@ Main purpose is the monitoring, chat announcement and audio alerting of short ti
 
 [Installation guide](https://github.com/Nomar111/pvpmonitor/wiki/Installation-Guide)
 
-****Important reminder: The "clickable bar" feature is highly experimental and works only when at time of bar creation you were out of combat (Blizzard restriction). If it throws a bug (shouldn't but may still happen) you have to reload Interface. So i don't recommend on using it for now.****
+****Important reminder: The "clickable bar" feature is highly experimental and works only when at time of bar creation you were out of combat (Blizzard restriction). If it throws a bug (shouldn't, but may still happen) you have to reload Interface. So i don't recommend on using it for now.****
 
 Screenshot of the options window:  
 ![](https://github.com/Nomar111/pvpmonitor/blob/master/wiki/options1.png)
