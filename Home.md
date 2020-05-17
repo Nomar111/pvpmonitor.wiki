@@ -8,7 +8,7 @@ Screenshot of the options window:
 ![](https://github.com/Nomar111/pvpmonitor/blob/master/wiki/options1.png)
 
 Screenshot of a progress bar: 
-![](https://github.com/Nomar111/pvpmonitor/blob/master/wiki/bars1.png)
+> ![](https://github.com/Nomar111/pvpmonitor/blob/master/wiki/bars1.png)
 
 Screenshot of chat announce (system): 
 ![](https://github.com/Nomar111/pvpmonitor/blob/master/wiki/chat1.png )
