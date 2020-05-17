@@ -12,3 +12,9 @@
 9. Paste
 10. Setup options and bar layout to your liking
 11. Win
+
+## Shared Media
+1. If you want to use my Shared Media library just download it (see above).
+2. Unpack with folder structure
+3. Copy to WoW addons folder (\Interface\AddOns)
+4. Restart WoW
