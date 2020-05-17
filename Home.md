@@ -23,6 +23,6 @@ To unlock the full potential of this WeakAura, i would heavily recommend using [
  
 I added my shared media folder with a lot of custom PVP sounds here. See [Installation guide](https://github.com/Nomar111/pvpmonitor/wiki/Installation-Guide#shared-media).
 
-ToDo: Documentation
+ToDo: Setup guide, testing, bugfixing
 
 Future modules: Interrupt/Spell school lockout and spell cast alerting.
