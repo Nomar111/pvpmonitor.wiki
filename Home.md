@@ -4,7 +4,7 @@ PVPMonitor is a WeakAura designed to be used in World of Warcraft Classic.
 
 Main purpose is the monitoring, chat announcement and audio alerting of short time buffs and debuffs on anyone within combat log range in a PVP environment. 
 
-Installation guide: https://github.com/Nomar111/pvpmonitor/wiki/Installation-Guide
+[Installation guide](https://github.com/Nomar111/pvpmonitor/wiki/Installation-Guide)
 
 Screenshot of the options window:  
 ![](https://github.com/Nomar111/pvpmonitor/blob/master/wiki/options1.png)
@@ -15,7 +15,7 @@ Screenshot of a progress bar:
 Screenshot of chat announce (system):   
 ![](https://github.com/Nomar111/pvpmonitor/blob/master/wiki/chat1.png )
 
-To use the full potential i would heavily recommend on using [LibSharedMedia](https://www.curseforge.com/wow/addons/libsharedmedia-3-0 ) to add custom sounds for each aura/spell:
+To use the full potential i would heavily recommend using [LibSharedMedia](https://www.curseforge.com/wow/addons/libsharedmedia-3-0 ) to add custom sounds for each aura/spell:
  
 I added my shared media with a lot of custom PVP sounds. See [Installation guide](https://github.com/Nomar111/pvpmonitor/wiki/Installation-Guide#shared-media).
 
