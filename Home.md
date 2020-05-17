@@ -4,6 +4,8 @@ PVPMonitor is a WeakAura designed to be used in World of Warcraft Classic.
 
 Main purpose is the monitoring, chat announcement and audio alerting of short time buffs and debuffs on anyone within combat log range in a PVP environment. 
 
+Installation guide: https://github.com/Nomar111/pvpmonitor/wiki/Installation-Guide
+
 Screenshot of the options window:  
 ![](https://github.com/Nomar111/pvpmonitor/blob/master/wiki/options1.png)
 
